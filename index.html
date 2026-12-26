@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Graknaire | Own Your Tomorrow</title>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--navy:#0a1330;--line:#263157;--gold:#d4af5a;--white:#f7f7f9;--grey:#b9bfd1}
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:var(--navy);color:var(--white);font:400 1rem/1.65 Sora,system-ui,sans-serif}
+main,header,footer{max-width:44rem;margin:auto;padding:1.5rem}
+header{font-weight:600;color:var(--gold);font-size:1.2rem}
+h1{font-size:clamp(2.6rem,11vw,4.5rem);line-height:1.1;font-weight:600;margin:3rem 0 1rem}
+p,li{color:var(--grey)}
+.bar{display:grid;grid-template-columns:repeat(6,1fr);gap:6px;margin:2.5rem 0 .6rem}
+.bar span{height:3.5rem;border:1px solid var(--gold);border-radius:3px}
+.bar span:nth-child(-n+4){background:var(--gold)}
+h2{font-size:1.4rem;margin:4rem 0 1rem;font-weight:600}
+ol{padding-left:1.4rem}
+li{padding:1rem 0;border-bottom:1px solid var(--line)}
+li::marker{color:var(--gold)}
+footer{margin-top:3rem;font-size:.85rem;color:var(--grey)}
+</style>
+</head>
+<body>
+<header>Graknaire</header>
+<main>
+  <h1>Own Your Tomorrow.</h1>
+  <p>A marketplace for getting the things you need through clear instalments, starting in Nigeria.</p>
+  <div class="bar" role="img" aria-label="Illustration: 4 of 6 instalments paid"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+  <p>Example: 4 of 6 instalments paid.</p>
+  <h2>How we plan to work</h2>
+  <ol>
+    <li>Choose a product from a verified vendor.</li>
+    <li>See the price, fees and payment dates before you agree.</li>
+    <li>Pay in instalments and track your progress.</li>
+  </ol>
+</main>
+<footer>Graknaire is in early development. No applications or payments are being accepted yet.</footer>
+</body>
+</html>
